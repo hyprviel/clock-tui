@@ -5,6 +5,7 @@ edition = "2024"
 
 [profile.release]
 lto = true
+panic = "abort"
 opt-level = "z"
 strip = "symbols"
 codegen-units = 1
@@ -12,6 +13,6 @@ codegen-units = 1
 [dependencies]
 anyhow = "1.0.100"
 chrono = "0.4.42"
-crossterm = "0.29.0"
+crossterm = "0.28.1"
 figlet-rs = "0.1.5"
 ratatui = "0.29.0"
