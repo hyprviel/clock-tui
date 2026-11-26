@@ -15,16 +15,8 @@ pub enum TimeFormat {
     Format24h,
 }
 
+#[derive(Default)]
 pub struct Config {
     pub time_format: TimeFormat,
     pub display_format: DisplayFormat,
-}
-
-impl Default for Config {
-    fn default() -> Self {
-        Self {
-            time_format: TimeFormat::default(),
-            display_format: DisplayFormat::default(),
-        }
-    }
 }
